@@ -1,0 +1,187 @@
+/* Pie Talk EP.03 · 为什么机器人还没有自己的 ChatGPT？ */
+
+@font-face { font-family: "IBM Plex Sans"; src: url("./fonts/IBMPlexSans-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("./fonts/IBMPlexSans-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("./fonts/IBMPlexSans-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("./fonts/IBMPlexSans-boldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("./fonts/IBMPlexMono-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("./fonts/IBMPlexMono-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+
+:root {
+  --paper: #f9f8f4;
+  --ink: #14161f;
+  --ink-soft: #3a3f4b;
+  --muted: #6b7180;
+  --subtle: #9aa0ab;
+  --hairline: #dfe1e6;
+  --navy: #12142b;
+  --blue: #3b5bfd;
+  --blue-soft: #e9ecfe;
+  --blue-line: #6b7ff5;
+  --lavender: #e8ebfd;
+  --red: #e4572e;
+  --red-soft: #fde6de;
+  --green-soft: #e3f5ec;
+  --green-line: #4fae7f;
+  --green-ink: #1f7a52;
+  --orange-soft: #fdebe5;
+  --orange-line: #e8775a;
+  --orange-ink: #c8452a;
+  --font-sans: "IBM Plex Sans", "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "IBM Plex Mono", "SF Mono", Menlo, "Noto Sans Mono CJK SC", ui-monospace, monospace;
+}
+
+.slidev-layout {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  padding: 2rem 3.2rem;
+}
+
+.slidev-layout h1 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0 0 0.9rem;
+}
+
+.slidev-layout p { margin: 0; }
+
+/* ---------- running header ---------- */
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--blue);
+  margin-bottom: 0.9rem;
+  letter-spacing: 0.01em;
+}
+
+.tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--orange-ink);
+  background: var(--red-soft);
+  border-radius: 999px;
+  padding: 0.12rem 0.6rem;
+  margin-bottom: 0.7rem;
+}
+
+.lead { color: var(--ink-soft); font-size: 0.82rem; line-height: 1.7; }
+.muted { color: var(--muted); }
+.mono { font-family: var(--font-mono); }
+.accent { color: var(--blue); }
+.hot { color: var(--red); }
+
+.seek {
+  display: flex;
+  gap: 2.4rem;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  margin-top: 1.1rem;
+}
+.seek b { color: var(--red); font-weight: 700; margin-right: 0.7rem; }
+
+/* ---------- full-bleed slide variants ---------- */
+.slidev-layout.navy { background: var(--navy); color: #fff; }
+.slidev-layout.navy .kicker { color: #8c9bff; }
+.slidev-layout.part { background: var(--blue); color: #fff; }
+.slidev-layout.chapter { background: var(--lavender); border-left: 12px solid var(--blue); }
+.slidev-layout.statement,
+.slidev-layout.navy,
+.slidev-layout.part,
+.slidev-layout.chapter { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+
+.statement-text { font-size: 1.7rem; font-weight: 700; line-height: 1.5; color: var(--ink); }
+.navy .statement-text { color: #fff; }
+
+.part-pill {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  background: #fff;
+  color: var(--blue);
+  margin-bottom: 0.8rem;
+}
+.chapter .part-pill { background: var(--blue); color: #fff; }
+
+.part-title { font-size: 2.3rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; }
+.chapter .part-title { color: var(--blue); }
+.part-quote { font-size: 0.72rem; margin-top: 2.2rem; opacity: 0.85; }
+.part-cite { font-family: var(--font-mono); font-size: 0.55rem; margin-top: 0.6rem; opacity: 0.7; text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* ---------- diagrams ---------- */
+.diagram { width: 100%; height: auto; display: block; }
+.diagram text { font-family: var(--font-sans); fill: var(--ink-soft); }
+.diagram .t-mono { font-family: var(--font-mono); }
+
+/* node row connectors for HTML diagrams */
+.conn { flex: 1; height: 0; border-top: 1.3px solid var(--blue-line); position: relative; min-width: 2.2rem; }
+.conn::after {
+  content: ""; position: absolute; right: -1px; top: -4.5px;
+  border-left: 7px solid var(--blue-line); border-top: 4px solid transparent; border-bottom: 4px solid transparent;
+}
+.conn.ink { border-color: var(--ink-soft); }
+.conn.ink::after { border-left-color: var(--ink-soft); }
+.conn.red { border-color: var(--orange-line); }
+.conn.red::after { border-left-color: var(--orange-line); }
+
+.box {
+  border: 1.3px solid #c9ccd4;
+  background: #fff;
+  border-radius: 6px;
+  padding: 0.28rem 0.9rem;
+  font-size: 0.72rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ---------- tables ---------- */
+.grid-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.grid-table th {
+  font-size: 0.55rem; font-weight: 400; color: var(--muted); text-transform: uppercase;
+  letter-spacing: 0.03em; text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1.3px solid var(--ink);
+}
+.grid-table td { padding: 0.75rem 0.6rem; border-bottom: 1px solid var(--hairline); vertical-align: middle; }
+
+.belief-row {
+  display: grid;
+  grid-template-columns: 4.2rem 7.6rem 10.5rem 1fr;
+  align-items: center;
+  border: 1.3px solid #b9c2f7;
+  background: #f1f3fe;
+  border-radius: 4px;
+  padding: 0.55rem 1rem;
+  margin-bottom: 0.65rem;
+  font-size: 0.72rem;
+}
+.belief-row:first-child { background: #fff; border-color: var(--ink); }
+.belief-row .no { font-family: var(--font-mono); font-size: 0.55rem; color: var(--muted); }
+.belief-row .name { font-weight: 700; font-size: 1rem; }
+.belief-row .kw { color: var(--blue); font-weight: 700; }
+.belief-row .desc { color: var(--ink-soft); }
+
+/* ---------- figures ---------- */
+.figure { display: flex; flex-direction: column; align-items: center; }
+.figure img { max-height: 19rem; max-width: 100%; object-fit: contain; }
+.figure .cap { font-size: 0.66rem; font-weight: 700; margin-top: 0.5rem; text-align: center; }
+.figure .cap span { display: block; font-weight: 400; color: var(--muted); }
+
+/* kicker pinned to top on centered-layout slides; statement text left-aligned */
+.slidev-layout.statement > .kicker,
+.slidev-layout.navy > .kicker,
+.slidev-layout.part > .kicker,
+.slidev-layout.chapter > .kicker { position: absolute; top: 2rem; left: 3.2rem; margin: 0; }
+.slidev-layout.statement, .slidev-layout.navy, .slidev-layout.part, .slidev-layout.chapter { text-align: left; }
+.statement-text, .statement-text p, .slidev-layout .lead { text-align: left; text-indent: 0; }
+.grid-table.big th { font-size: 0.68rem; }
+.grid-table.big td { font-size: 1.42rem; line-height: 1.4; padding: 1.1rem 0.6rem; }
+.grid-table.big td.font-bold { font-size: 1.05rem; }
