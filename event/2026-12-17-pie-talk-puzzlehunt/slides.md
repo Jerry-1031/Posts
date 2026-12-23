@@ -1,6 +1,12 @@
 ---
-mdc: true
+theme: default
 title: How to PuzzleCTF - Lec 1
+author: Jerry1031
+mdc: true
+fonts:
+  sans: Noto Sans CJK SC, Noto Sans SC, Noto Sans
+  mono: JetBrains Mono, Noto Sans Mono CJK SC
+  provider: none
 ---
 
 # How to PuzzleCTF
@@ -49,13 +55,13 @@ Jerry1031
 
 > [【谜色星期五】剪刀](https://mp.weixin.qq.com/s/N1Kepfei93r_Dcl_pWzIlw)
 
-![](/m3.png){width=450px}
+![](./assets/m3.webp){width=450px}
 
 答案是一个汉字。
 
 ---
 
-![](/m3s.png){width=450px}
+![](./assets/m3s.webp){width=450px}
 
 > 将左侧的图形看作剪刀，右侧的度数则是两个形状张开的角度。在张开的角度是90度时，正好能够形成“**咕**”这个汉字。
 
@@ -65,13 +71,13 @@ Jerry1031
 
 > [【谜色星期五】杯谜宴](https://mp.weixin.qq.com/s/treP3uZxul9khsHzJ3WREw)
 
-![](/m6.png){width=320px}
+![](./assets/m6.webp){width=320px}
 
 答案是一个四字母英文单词（在 Puzzlehunt 传统中，一般表示为 **(4)**）
 
 ---
 
-![](/m6s.png){width=320px}
+![](./assets/m6s.webp){width=320px}
 
 > 图中给出了一桶杯面的示意图，但其正面杯壁上的LOGO缺失了一部分。通过对比原先“合味道”的LOGO可以发现，缺失的部分是四个白色区域，而这四个白色区域分别形似L、O、A、D四个字母（按箭头顺序），因此答案是**LOAD**。
 > 
@@ -106,9 +112,9 @@ Jerry1031
 
 正好介绍到这里了，来鉴赏一道精彩的逻辑性谜题变种。逻辑谜题：数桥
 
-![](/bridge.png){width=200px}
+![](./assets/bridge.webp){width=200px}
 
-![](/bridge_ans.png){width=200px}
+![](./assets/bridge_ans.webp){width=200px}
 
 ---
 
@@ -116,7 +122,7 @@ Jerry1031
 
 *To solve this puzzle, you need to find your backbone...*
 
-![](/3cd1a57e89bdb4bc.png){width=320px}
+![](./assets/backbone-hashi.webp){width=320px}
 
 <v-clicks>
 
@@ -128,9 +134,9 @@ Jerry1031
 
 ---
 
-![](/a70590397a8adfea.png){width=320px}
+![](./assets/backbone-hashi-sol.webp){width=320px}
 
-![](/ead6ee07b443b722.png){width=320px}
+![](./assets/backbone-peptide.webp){width=320px}
 
 ---
 
@@ -152,13 +158,13 @@ Jerry1031
 
 *这个瓶子拥有着不符合时代的审美和工艺。*
 
-![](/3b14829320784666a3b2403c12c179ca.webp){width=144px}
+![](./assets/ccbc12-bottle.webp){width=144px}
 
 ---
 
 从瓶口向瓶中倒水，水流会根据隔断的形状逐个填满字母对应的凹槽直至灌满瓶子。
 
-![](/a-1709.png)
+![](./assets/a-1709.webp)
 
 按凹槽灌满顺序读取字母可得答案：`MANDATORY REPORTING`。
 
@@ -168,7 +174,7 @@ Jerry1031
 
 **《奇怪的瓶子》** *这个瓶子拥有着不符合时代的审美和工艺。*
 
-![](/3b14829320784666a3b2403c12c179ca.webp){width=64px}
+![](./assets/ccbc12-bottle.webp){width=64px}
 
 <v-clicks>
 
@@ -214,7 +220,7 @@ Jane Street：量化金融公司，每月发布一个 [谜题](https://www.janes
 
 2026/12: Shadowboxing
 
-![](/shadowboxing.jpg){width=540}
+![](./assets/shadowboxing.webp){width=540px}
 
 又是类纸笔！
 
@@ -232,7 +238,7 @@ Jane Street：量化金融公司，每月发布一个 [谜题](https://www.janes
 
 [**为什么要解谜？**](https://mp.weixin.qq.com/s/0qmZyah2KG1nCVQterIqbA)
 
-> Jane Street 这样的公司怎么会有一个谜题页面？解谜这一行为虽然看似抽象，但其本质却与我们在 Jane Street 的**工作如出一辙**。  d
+> Jane Street 这样的公司怎么会有一个谜题页面？解谜这一行为虽然看似抽象，但其本质却与我们在 Jane Street 的**工作如出一辙**。  
 > 只有发现金融市场中的**新问题**，并找出（可能新颖的）**解决方法**，Jane Street 才能继续**蓬勃发展**。尽管我们有既定的策略，但也清醒地认识到，如果我们想到了一个好主意，其他人可能很快也会想到。在保持成功所必需的技能中，最重要的就是**创造性地解决问题**，或者说**解谜**。  
 > 数字谜题、逻辑谜题、有明确答案和没有明确答案的谜题、有明确规则和没有明确规则的谜题 — 这些都是 Jane Street **日常生活**的一部分，因此我们选择在网站上开辟一个专门的谜题版块。此外，解开谜题的**感觉也很棒**。  
 > 一言以蔽之，解答这样的谜题不仅挑战思维，也为我们的工作带来乐趣和**创新的视角**。
@@ -263,7 +269,7 @@ Jane Street：量化金融公司，每月发布一个 [谜题](https://www.janes
 *帮助 deepseek 识别下面的文字吧*  
 *每个部分（单词）之间使用 下划线分割，忽略大小写*
 
-![](/dsv2.png){width=320px}
+![](./assets/dsv2.webp){width=320px}
 
 ---
 
@@ -293,9 +299,9 @@ Jane Street：量化金融公司，每月发布一个 [谜题](https://www.janes
 
 *月照纱窗，字字孔明诸格亮。*
 
-![](/sc1.png){width=480px}
+![](./assets/sc1.webp){width=480px}
 
-![](/sc3.png){width=480px}
+![](./assets/sc3.webp){width=480px}
 
 每行是一个四字成语
 
@@ -311,9 +317,9 @@ Jane Street：量化金融公司，每月发布一个 [谜题](https://www.janes
 
 把一个四字成语中汉字内部的**封闭孔洞部分**涂成白色，其余笔画与背景全部涂黑
 
-![](/sc2.png){width=480px}
+![](./assets/sc2.webp){width=480px}
 
-![](/sc4.png){width=480px}
+![](./assets/sc4.webp){width=480px}
 
 <v-click>
 
@@ -327,9 +333,9 @@ Flavor Text **字字珠玑**，对其要**咬文嚼字**
 
 *月照纱窗，字字孔明诸格亮。*
 
-![](/image_1-283c9a4af174f16035380fdfe62da3e7.webp){width=640px}
+![](./assets/window-moon-visual.webp){width=640px}
 
-![](/image_7-99a8c43d0a137a746914644a93ed2b41.webp){width=640px}
+![](./assets/window-moon-grid.webp){width=640px}
 
 <v-click>
 
@@ -366,8 +372,8 @@ PuzzleHunt 中很重要的一点便是提示的设计。
 
 回到谜题的 **标准三部分结构（题目名称、风味文本、题目本身）** ，看看这道题的三部分都是如何精妙设计出的：
 
-![](/image_1-283c9a4af174f16035380fdfe62da3e7.webp){width=240px}
-![](/image_7-99a8c43d0a137a746914644a93ed2b41.webp){width=240px}
+![](./assets/window-moon-visual.webp){width=240px}
+![](./assets/window-moon-grid.webp){width=240px}
 
 <v-clicks>
 
@@ -479,7 +485,7 @@ URL: https://nazo.one-story.top/nazo-3
 
 随便找的一个[集合站](https://miyeji.cn/)
 
-![](/ARG.png){width=480px}
+![](./assets/ARG.webp){width=480px}
 
 ---
 
@@ -501,7 +507,7 @@ URL: https://nazo.one-story.top/nazo-3
 
 #### Phigros：十七的宝藏
 
-![](/19878d1724a53e8a472673dd0bd2b36ad7ae96a4.jpg){width=180px}
+![](./assets/phigros-17.webp){width=180px}
 
 没太研究，不说太详细了
 
@@ -569,7 +575,7 @@ URL: https://nazo.one-story.top/nazo-3
 
 > [❖ 𝐊𝐀𝐋𝐄𝐈𝐃×𝐒𝐂𝐎𝐏𝐄 ❖](https://acm.shanghaitech.edu.cn/d/G3eKP1E_2025/p/A0009) 与 [题解](https://acm.shanghaitech.edu.cn/d/G3eKP1E_2025/p/A0009/solution)  
 
-![](/poster.jpg){width=240}
+![](./assets/kaleidscope-poster.webp){width=240px}
 
 ---
 
@@ -577,7 +583,7 @@ URL: https://nazo.one-story.top/nazo-3
 
 > [GEEKPIE BOXXX](https://acm.shanghaitech.edu.cn/d/G3eKP1E_2026/p/A0007) 与 [题解](https://acm.shanghaitech.edu.cn/d/G3eKP1E_2026/p/A0007/solution)
 
-![](/geekpie-boxxx-loading-2.png){width=400}
+![](./assets/geekpie-boxxx-loading-2.webp){width=400px}
 
 ---
 
@@ -585,7 +591,7 @@ URL: https://nazo.one-story.top/nazo-3
 
 > [CCBC 13/14 五彩斑斓的黑白](https://archive.cipherpuzzles.com/index.html#/problem?c=ccbc13/problems/CCBC-14/24)
 
-![](/五彩斑斓的黑白.png)
+![](./assets/colorful-bw.webp)
 
 ---
 
@@ -618,7 +624,7 @@ hsl(222,32%,95%)
 
 也就是说，我们要把色相的数字当成角度，按顺序在一个圆上连线。
 
-![](/f92be7a466094c27acba3ffc500590f8.webp){width=360px}
+![](./assets/colorful-bw-planes.webp){width=360px}
 
 可以看出答案是 PLANES。
 
