@@ -185,3 +185,9 @@
 .grid-table.big th { font-size: 0.68rem; }
 .grid-table.big td { font-size: 1.42rem; line-height: 1.4; padding: 1.1rem 0.6rem; }
 .grid-table.big td.font-bold { font-size: 1.05rem; }
+
+:root,
+html.dark:root {
+  color-scheme: only light;
+  --geekpie-slides-color-schema: light;
+}
