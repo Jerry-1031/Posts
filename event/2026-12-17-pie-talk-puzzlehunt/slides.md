@@ -7,6 +7,7 @@ fonts:
   sans: Noto Sans CJK SC, Noto Sans SC, Noto Sans
   mono: JetBrains Mono, Noto Sans Mono CJK SC
   provider: none
+colorSchema: dark
 ---
 
 # How to PuzzleCTF
