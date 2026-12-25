@@ -113,9 +113,13 @@ Jerry1031
 
 正好介绍到这里了，来鉴赏一道精彩的逻辑性谜题变种。逻辑谜题：数桥
 
-![](./assets/bridge.webp){width=200px}
+<div class="mt-4 flex flex-wrap items-start gap-8">
 
-![](./assets/bridge_ans.webp){width=200px}
+![](./assets/bridge.webp){width=240px}
+
+![](./assets/bridge_ans.webp){width=240px}
+
+</div>
 
 ---
 
